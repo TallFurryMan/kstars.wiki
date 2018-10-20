@@ -7,3 +7,6 @@ Some documentation getting shaped for KStars
 - I want to [[always reset the capture count of all sequence jobs when starting|]]
 ## Scheduler Module
 - I want to [[control the progress of scheduler jobs based on capture storage|]]
+- I want to [[start the observation of a target when its altitude is higher than X degrees|]]
+- I want to [[start the observation of a target when its angle to the Moon is greater than X degrees|]]
+- I want to [[start the observation of a target during night time only|]]
