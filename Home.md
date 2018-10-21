@@ -10,3 +10,6 @@ Some documentation getting shaped for KStars
 - I want to [[start the observation of a target when its altitude is higher than X degrees|]]
 - I want to [[start the observation of a target when its angle to the Moon is greater than X degrees|]]
 - I want to [[start the observation of a target during night time only|]]
+- I want to [[start the observation of a target when it is between -X and +X minutes of its culmination|]]
+- I want to [[start the observation of a target at a fixed time|]]
+- I want to [[finish the observation of a target at a fixed time|]]
