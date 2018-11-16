@@ -1,6 +1,6 @@
 If the scheduler job to modify was created previously, double-click its line in the job table to enter edit mode. If the job is being created, the constraint can be set immediately.
 
-Change the startup conditions to the "Culmination" constraint, and specify a positive or negative offset in minutes to the culmination time of the target from the KStars geographic location before starting the observation. The startup constraint is set to "as soon as possible" by default.
+Change the startup conditions to the "Culmination" constraint, and specify a positive or negative offset in minutes to the culmination time of the target from the KStars geographic location before starting the observation. The startup constraint is set to "as soon as possible" by default. The date and time is local to the KStars geographic position.
 
 Target will then be scheduled to start at the next culmination date and time, adjusted by the specified offset.
 
