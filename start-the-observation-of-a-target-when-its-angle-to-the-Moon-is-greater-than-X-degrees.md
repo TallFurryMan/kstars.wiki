@@ -1,0 +1,5 @@
+If the scheduler job to modify was created previously, double-click its line in the job table to enter edit mode. If the job is being created, the constraint can be set immediately.
+
+Enable the "Moon Separation" constraint and specify a minimum angle target and Moon should be separated from from the KStars geographic location before starting the observation. The constraint is disabled by default. Target will be then scheduled on the day that separation is higher than the minimum angle.
+
+**Known bug:** The implementation of this constraint is currently mixed into the altitude constraint, and prevents the altitude check from succeeding if the angle is not large enough. However, the altitude constraint will only look for a suitable date and time in the next rise and set cycle, or 24 hours. As the separation with the Moon will not change much during that time, the job will often end up invalid.
