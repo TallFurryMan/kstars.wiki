@@ -13,3 +13,5 @@ Some documentation getting shaped for KStars
 - I want to [[start the observation of a target when it is culminating|]]
 - I want to [[start the observation of a target at a fixed time|]]
 - I want to [[finish the observation of a target at a fixed time|]]
+- I want to [[change the order of observation of targets|]]
+- I want to [[sort observations of targets per their altitude|]]
