@@ -2,6 +2,6 @@ If the scheduler job to modify was created previously, double-click its line in 
 
 Change the startup conditions to the "Start At" constraint, and specify a date and time at which starting the observation. The startup constraint is set to "as soon as possible" by default. The date and time is local to the KStars geographic position.
 
-Target will then be scheduled to start at the indicated date and time.
+Target observation will then be scheduled to start at the indicated date and time.
 
 **Known bug:** Because the real conditions in which the jobs execute may make the duration of the previous job longer than expected, it may happen that some jobs are aborted before starting because the startup time is passed at the moment they are started. It is currently not possible to customize the duration of the preliminary steps of a job, and a job scheduled to start at a fixed time will not accept to start at a different time. To partially resolve this situation, increase the lead time in the Ekos options to relax the precision of the job startup time and help with the schedule of prior jobs.
