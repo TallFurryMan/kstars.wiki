@@ -7,6 +7,7 @@ Select an observation target by clicking on its line in the job table. That line
 - If the selected job is the last of the list, the "down" icon is disabled.
 - If the selected job is the only one in the list, the "up" and "down" icons are disabled.
 - In other situations both "up" and "down" icons are enabled.
+
 Clicking the enabled "up" button will swap the selected job with its previous sibling. Clicking the enabled "down" button will swap the selected job with its following sibling.
 
 The schedule of the observation targets following and including the swapped jobs will re-evaluate automatically after the operation.
